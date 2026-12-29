@@ -1,0 +1,28 @@
+# Local environments and build output
+.venv/
+.deps/
+.build/
+.tmp/
+wheelhouse/
+dist/
+build/
+__pycache__/
+*.py[cod]
+
+# Local OS / editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Real quotation workbooks, exported Excel, binaries and screenshots are never committed
+*.xls
+*.xlsx
+*.xlsm
+*.exe
+*.zip
+*.log
+samples/
+screenshots/
+screenshots_*/
+testdata/
